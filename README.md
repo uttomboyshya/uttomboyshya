@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋 I'm Uttom Boyshya
 
-<!--
-**uttomboyshya/uttomboyshya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 Learning Python & Machine Learning  
+💻 Beginner in Data Science & AI  
+🚀 Building projects and improving skills daily  
+📍 Based in Bangladesh  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- Python (Beginner)
+- NumPy / Pandas (Learning)
+- Machine Learning (Basics)
+- Git & GitHub
+
+---
+
+## 📌 Current Goals
+- Strengthen Python fundamentals
+- Build ML projects
+- Prepare for entry-level tech jobs
+
+---
+
+## 🔗 Connect with me
+- LinkedIn: https://www.linkedin.com/in/uttom-boyshya
