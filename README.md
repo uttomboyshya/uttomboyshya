@@ -23,4 +23,4 @@
 ---
 
 ## 🔗 Connect with me
-- LinkedIn: https://www.linkedin.com/in/uttom-boyshya
+-https://www.linkedin.com/in/uttom-boyshya-35b4323b7/
